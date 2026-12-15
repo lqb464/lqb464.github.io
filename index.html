@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luong Quoc Binh — Portfolio Template</title>
+    <meta name="description" content="Sample Data Science, AI/ML & MLOps portfolio template for Luong Quoc Binh (lqb464)." />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23080c12'/%3E%3Cpath d='M7 10l6 6-6 6M15 22h10' stroke='%2338bdf8' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Classic defer scripts for zero-build file:// and GitHub Pages compatibility -->
+    <script defer src="data/profile.js"></script>
+    <script defer src="data/projects.js"></script>
+    <script defer src="data/docTech.js"></script>
+    <script defer src="data/fieldNotes.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="portfolio-shell">
+      <!-- Mobile Sticky Header -->
+      <header class="mobile-header">
+        <a href="#/" class="brand-link" id="mobile-brand">
+          <span class="brand-icon" aria-hidden="true"></span>
+          <span>lqb464.portfolio</span>
+        </a>
+        <button
+          type="button"
+          class="icon-btn"
+          id="open-menu-btn"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        ></button>
+      </header>
+
+      <!-- Mobile Overlay Backdrop -->
+      <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
+      <!-- Fixed Left Workspace Sidebar -->
+      <aside class="sidebar" id="sidebar" aria-label="Workspace sidebar">
+        <div class="sidebar-inner">
+          <div class="sidebar-header">
+            <a href="#/" class="sidebar-brand" id="sidebar-brand-link">
+              <span class="brand-icon" id="sidebar-brand-icon" aria-hidden="true"></span>
+              <div>
+                <p class="brand-title">lqb464.portfolio</p>
+                <p class="brand-version">ml_systems / v1.0</p>
+              </div>
+            </a>
+            <button
+              type="button"
+              class="icon-btn mobile-only"
+              id="close-menu-btn"
+              aria-label="Close navigation"
+            ></button>
+          </div>
+
+          <label class="sidebar-search">
+            <span class="search-icon" id="sidebar-search-icon" aria-hidden="true"></span>
+            <input
+              type="search"
+              id="workspace-search"
+              placeholder="search_workspace..."
+              autocomplete="off"
+              aria-label="Search workspace navigation"
+            />
+            <kbd class="search-kbd">/</kbd>
+          </label>
+
+          <nav class="sidebar-nav" id="sidebar-nav" aria-label="Portfolio navigation"></nav>
+
+          <div class="sidebar-footer">
+            <div class="footer-top-row">
+              <div class="social-links" id="sidebar-socials"></div>
+            </div>
+            <p class="status-line">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="sidebar-status-text">open_to_ai_ml_internships</span>
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Viewport -->
+      <main id="app" class="main-content" tabindex="-1"></main>
+    </div>
+
+    <!-- Image Zoom Lightbox -->
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Expanded image preview">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image preview">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </body>
+</html>
